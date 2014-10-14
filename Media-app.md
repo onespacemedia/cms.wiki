@@ -35,14 +35,39 @@ class MyModel(models.Model):
 
     # A required image.
     image = ImageRefField()
-    
+
     # An optional file.
     file = FileRefField(
-        blank = True,
-        null = True,
+        blank=True,
+        null=True,
+    )
+
+    video = VideoRefField(
+        blank=True,
+        null=True
+    )
+
+    video_file = VideoFileRefField(
+        blank=True,
+        null=True
     )
 ```
 
 CMS admin users will be able to link previously uploaded files and images into `FileRefField` and `ImageRefField`
 properties, allowing files and images to be re-used between models. They can also upload new files and images directly into
 these fields if there's nothing in the media database that currently matches their needs.
+
+```python
+from cms.apps.media.models import ImageRefField, FileRefField
+
+class MyModel(models.Model):
+
+    # A required image.
+    image = ImageRefField()
+
+    # An optional file.
+    file = FileRefField(
+        blank=True,
+        null=True,
+    )
+```
