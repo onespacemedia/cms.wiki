@@ -60,3 +60,7 @@ your site has multiple blogs, then you can specify the blog you wish to render b
 You can modify the mini news feed template by overriding `news/includes/article_latest_list.html`. For complete flexibility, you
 can use the `get_article_latest_list` assignment tag to assign the queryset of latest articles to a context variable to render
 manually.
+
+## Enabling the News Approval System
+
+In your Django config set `NEWS_APPROVAL_SYSTEM` to `True`
