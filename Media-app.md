@@ -57,17 +57,4 @@ CMS admin users will be able to link previously uploaded files and images into `
 properties, allowing files and images to be re-used between models. They can also upload new files and images directly into
 these fields if there's nothing in the media database that currently matches their needs.
 
-```python
-from cms.apps.media.models import ImageRefField, FileRefField
-
-class MyModel(models.Model):
-
-    # A required image.
-    image = ImageRefField()
-
-    # An optional file.
-    file = FileRefField(
-        blank=True,
-        null=True,
-    )
-```
+A `VideoRefField` allows you to select a Video object, a Video object contains multiple Video files selected by using a `VideoFileRefField`
