@@ -58,3 +58,9 @@ properties, allowing files and images to be re-used between models. They can als
 these fields if there's nothing in the media database that currently matches their needs.
 
 A `VideoRefField` allows you to select a Video object, a Video object contains multiple Video files selected by using a `VideoFileRefField`
+
+## Using the media app in your templates
+
+We use `Sorl-thumbnail` to create images on the front end.
+
+There is extensive documentation for this here: [http://sorl-thumbnail.readthedocs.org/en/latest/examples.html#template-examples](http://sorl-thumbnail.readthedocs.org/en/latest/examples.html#template-examples)
